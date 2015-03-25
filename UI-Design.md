@@ -14,7 +14,7 @@ Vertical Scroll : Allowed
 
 
 
-#**Exceptions**
+#Exceptions
 ##WHEN 
 -time
 
