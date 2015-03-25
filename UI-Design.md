@@ -1,33 +1,33 @@
-**UI Standard**
-Size
+#UI Standard
+##Size
 -1280 * 1024
 
-Navigation
+##Navigation
 -Top Link Menu
 -Left side : Exception group list
 -Main Page : Details Tab
 -Bottom : 
 
-Scroll
+##Scroll
 Horizontal Scroll : Never
 Vertical Scroll : Allowed
 
 
 
-**Exceptions**
-WHEN 
+#**Exceptions**
+##WHEN 
 -time
 
-WHERE 
+##WHERE 
 URL
 Device & OS
 Browser version
 Geographical Region ( ip )
 
-WHO
+##WHO
 Named User
 Anonymous( group by ip )
 
-WHAT
+##WHAT
 -stack trace
 -request header
