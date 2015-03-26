@@ -49,15 +49,15 @@ Detail Tab : To be developed
 
 ***
 Bugsnag
-https://bugsnag.com/tour
-  > Competitors(Bug-reporting platforms) : Crittercism, Crashlytics, Splunk acqusition BusgSense, Airbrake, Exceptional,
-  > Competitors(full platform services ) : Splunk, New Relic
+https://bugsnag.com/tour  
+  Competitors(Bug-reporting platforms) : Crittercism, Crashlytics, Splunk acqusition BusgSense, Airbrake, Exceptional  
+  Competitors(full platform services ) : Splunk, New Relic  
 
-Crittercism
-http://www.crittercism.com/features
+Crittercism  
+http://www.crittercism.com/features  
 
-Bugsense
-http://techcrunch.com/2013/09/20/bugsnag-the-error-reporting-platform-used-by-linkedin-and-others-raises-1-2m-seed-round/
+Bugsense  
+http://techcrunch.com/2013/09/20/bugsnag-the-error-reporting-platform-used-by-linkedin-and-others-raises-1-2m-seed-round/  
 
-airbrake
-https://airbrake.io/
+airbrake  
+https://airbrake.io/  
