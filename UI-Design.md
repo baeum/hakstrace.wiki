@@ -48,7 +48,7 @@ Detail Tab : To be developed
 ### Referernce & Benchmark
 
 ***
-Bugsnag
+Bugsnag  
 https://bugsnag.com/tour  
   Competitors(Bug-reporting platforms) : Crittercism, Crashlytics, Splunk acqusition BusgSense, Airbrake, Exceptional  
   Competitors(full platform services ) : Splunk, New Relic  
